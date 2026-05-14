@@ -1,0 +1,9 @@
+data strucctures are diff ways  of oraganizing data on ypur co puter that can be used efficiently
+
+0(1) constan time accesing specific elem
+o(N) linear time loop through array item (linear sear h)
+olog(N) logarithmic find elem in sortedarray
+
+# qudratic is  better than the exponential recursion
+ 
+ 
