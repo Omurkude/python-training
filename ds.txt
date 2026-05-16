@@ -6,4 +6,13 @@ olog(N) logarithmic find elem in sortedarray
 
 # qudratic is  better than the exponential recursion
  
+ to remove spaces 
+ rstrip() : right side
+ lstrip(: left
+    strip():both side
+ )
+
+
+
+ Binarby searchh : sorted array   andrej karpathy  
  

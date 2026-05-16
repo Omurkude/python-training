@@ -1,1 +1,1 @@
-Learning python and data structures
+Learning python and data structure
