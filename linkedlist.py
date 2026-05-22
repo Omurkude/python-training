@@ -1,175 +1,271 @@
-# class Node:
-#     def __init__(self,data):
-#         self.data = data # instance separate memory
-#         self.Next = None
-# class Linkedlist:
-#     def __init__(self):
-#         self.head = None
+# # class Node:
+# #     def __init__(self,data):
+# #         self.data = data # instance separate memory
+# #         self.Next = None
+# # class Linkedlist:
+# #     def __init__(self):
+# #         self.head = None
 
-# linkedlist = Linkedlist()
-# linkedlist.head = Node(5)
-# second =  Node(10)
-# third =  Node(20)
-# fourth =  Node(30)
+# # linkedlist = Linkedlist()
+# # linkedlist.head = Node(5)
+# # second =  Node(10)
+# # third =  Node(20)
+# # fourth =  Node(30)
 
-# linkedlist.head.next = second
-# second.next = third
-# third.next  = fourth
+# # linkedlist.head.next = second
+# # second.next = third
+# # third.next  = fourth
 
 
-# while linkedlist.head != None:
+# # while linkedlist.head != None:
     
-#     print(linkedlist.head.data,"|", linkedlist.head.next,"->0", end = " ")
-#     linkedlist.head = linkedlist.head.next
+# #     print(linkedlist.head.data,"|", linkedlist.head.next,"->0", end = " ")
+# #     linkedlist.head = linkedlist.head.next
 
-class Node:
+# class Node:
 
-    def __init__(self, data):
+#     def __init__(self, data):
 
-        self.data = data
-        self.next = None
-
-
-class Linkedlist:
-
-    def __init__(self):
-
-        self.head = None
-        self.tail = None
+#         self.data = data
+#         self.next = None
 
 
-    def addNode(self, value):
+# class Linkedlist:
 
-        node = Node(value)
+#     def __init__(self):
 
-        if self.head is None:
-
-            self.head = node
-            self.tail = node
-
-        else:
-
-            self.tail.next = node
-            self.tail = node
+#         self.head = None
+#         self.tail = None
 
 
-    def display(self):
+#     def addNode(self, value):
 
-        temp = self.head
+#         node = Node(value)
 
-        while temp != None:
+#         if self.head is None:
 
-            print(temp.data, "->", end=" ")
+#             self.head = node
+#             self.tail = node
 
-            temp = temp.next
+#         else:
 
-        print("None")
-    def addNodeatBegining(self,value):
-        self.node = Node(value)
-        if self.head is None:
-         self.head = self.node
-         self.tail = self.node
-        else: 
-            self.node.next = self.head
-            self.head = self.node
-    def addnodeinbetween(self, index, value):
+#             self.tail.next = node
+#             self.tail = node
 
-     node = Node(value)
 
-    # insert at beginning
-     if index == 0:
-        node.next = self.head
-        self.head = node
+#     def display(self):
 
-        if self.tail is None:
-            self.tail = node
+#         temp = self.head
 
-        return
+#         while temp != None:
 
-     temp = self.head
-     count = 0
+#             print(temp.data, "->", end=" ")
 
-    # move till node before required index
-     while temp is not None and count < index - 1:
-        temp = temp.next
-        count += 1
+#             temp = temp.next
 
-    # invalid index
-     if temp is None:
-        print("Invalid index")
-        return
+#         print("None")
+#     def addNodeatBegining(self,value):
+#         self.node = Node(value)
+#         if self.head is None:
+#          self.head = self.node
+#          self.tail = self.node
+#         else: 
+#             self.node.next = self.head
+#             self.head = self.node
+#     def addnodeinbetween(self, index, value):
 
-    # insert node
-     node.next = temp.next
-     temp.next = node
+#      node = Node(value)
 
-    # if inserted at last update tail
-     if node.next is None:
-        self.tail = node
+#     # insert at beginning
+#      if index == 0:
+#         node.next = self.head
+#         self.head = node
+
+#         if self.tail is None:
+#             self.tail = node
+
+#         return
+
+#      temp = self.head
+#      count = 0
+
+#     # move till node before required index
+#      while temp is not None and count < index - 1:
+#         temp = temp.next
+#         count += 1
+
+#     # invalid index
+#      if temp is None:
+#         print("Invalid index")
+#         return
+
+#     # insert node
+#      node.next = temp.next
+#      temp.next = node
+
+#     # if inserted at last update tail
+#      if node.next is None:
+#         self.tail = node
      
 
 
 
 
-if __name__ == '__main__':
+# if __name__ == '__main__':
 
-    object = Linkedlist()
+#     object = Linkedlist()
 
-    while True:
+# #     while True:
 
-        print("1. Add Node Linkedlist : ")
-        print("2. Add Node to begining : ")
-        print("3. Add Node in between: ")
-        print("4. Add Node at end : ")
-        print("5. display the linkedlist : ")
-        print("6. Exit: ")
+# #         print("1. Add Node Linkedlist : ")
+# #         print("2. Add Node to begining : ")
+# #         print("3. Add Node in between: ")
+# #         print("4. Add Node at end : ")
+# #         print("5. display the linkedlist : ")
+# #         print("6. Exit: ")
 
-        ch = input("enter your choice ")
+# #         ch = input("enter your choice ")
 
-        if ch == "1":
+# #         if ch == "1":
 
-            value = int(input("Enter value for node : "))
+# #             value = int(input("Enter value for node : "))
 
-            object.addNode(value)
+# #             object.addNode(value)
 
-            print("Node added")
-
-
-        elif ch == "2":
-            value = int(input("ENTER value"))
-            object.addNodeatBegining(value)
-
-            print("Add Node to beginning functionality")
+# #             print("Node added")
 
 
-        elif ch == "3":
-            value = int (input("ENter the value"))
-            index = int (input("ENter the value"))
-            object.addnodeinbetween(index,value)
-            print("Added Node in between ")
+# #         elif ch == "2":
+# #             value = int(input("ENTER value"))
+# #             object.addNodeatBegining(value)
+
+# #             print("Add Node to beginning functionality")
 
 
-        elif ch == "4":
-
-            print("Add Node at end functionality")
-
-
-        elif ch == "5":
-
-            object.display()
+# #         elif ch == "3":
+# #             value = int (input("ENter the value"))
+# #             index = int (input("ENter the value"))
+# #             object.addnodeinbetween(index,value)
+# #             print("Added Node in between ")
 
 
-        elif ch == "6":
+# #         elif ch == "4":
 
-            print("Program ended")
-
-            break
+# #             print("Add Node at end functionality")
 
 
-        else:
+# #         elif ch == "5":
 
-            print("Invalid choice")
+# #             object.display()
+
+
+# #         elif ch == "6":
+
+# #             print("Program ended")
+
+# #             break
+
+
+# #         else:
+
+# #             print("Invalid choice")
     
 
-# when main problem can be divideed into similar sub problem use recursion
-# in tree we have to do depth first search in  recurrsion usess stcka memory 
+# # when main problem can be divideed into similar sub problem use recursion
+# # in tree we have to do depth first search in  recurrsion usess stcka memory 
+
+
+# # def factorial(num):
+# #     if num <=1:
+# #         return 1
+# #     return num * factorial(num-1)
+
+# # print(factorial(4))
+
+
+# def capitalizeFirst(arr):
+
+#     result = []
+#     if len(arr) == 0:
+#         return result
+    
+#     result.append(arr[0][0].upper() + arr[0][1:])
+#     return result + capitalizeFirst(arr[1:])
+
+# print(capitalizeFirst(['car','taco', 'banana']))
+
+# def poweer(base , expend):
+#     if expend == 0: 
+#      return 1
+#     return base* poweer(base,expend)
+
+# # print(poweer(2,0))
+# # print(poweer(2,2))
+# # print(poweer(2,4))
+# def productofarray(arr):
+#     if len(arr) == 0:
+#       return 1 
+#     return arr[0] * productofarray(arr[1:])
+
+# print(productofarray([1,2,3]))
+# print(productofarray([1,2,3,4,5]))
+# def reverse(strng):
+
+#     if len(strng) <= 1:
+#         return strng
+
+#     return strng[len(strng)-1] + reverse(strng[0:len(strng)-1])
+
+# # print(reverse('python'))
+# # print(reverse('application'))
+
+# def recursiveRange(num):
+#     if num<= 0 :
+#         return 0 
+#     return num+recursiveRange(num-1)
+
+# print(recursiveRange(10))
+
+def ispalindrome(strng):
+
+    if len(strng) <= 1:
+        return True
+
+    if strng[0] != strng[len(strng)-1]:
+        return False
+
+    return ispalindrome(strng[1:len(strng)-1])
+
+print(ispalindrome("awesome"))
+print(ispalindrome("madam"))
+
+print(False)
+
+
+
+# find the first positive number integer 
+arr = [-5, -2, 0, -1, 7, 9]
+
+for i in arr:
+
+    if i > 0:
+
+        print("First positive integer is:", i)
+
+        break
+
+
+    # find first smallest number 
+    arr = [-5, 7, 2, 9, -1, 1]
+
+smallest = None
+
+for i in arr:
+
+    if i > 0:
+
+        if smallest is None or i < smallest:
+
+            smallest = i
+
+print("Smallest positive integer is:", smallest)
